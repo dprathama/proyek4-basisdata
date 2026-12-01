@@ -83,7 +83,12 @@ perpustakaan/
 4. Menu **Denda** -> klik **Tandai Lunas** setelah denda dibayar.
 5. Data master (buku, kopi buku, anggota) dikelola lewat menu masing-masing.
 
-## 6. Screenshot yang Perlu Dilampirkan
-
-Beranda, daftar peminjaman, form peminjaman baru, form pengembalian, daftar denda,
-serta contoh tambah/edit/hapus (dengan popup konfirmasi) pada salah satu modul master.
+## 6. Screenshot 
+(docs\screenshot\Screenshot 2026-11-30 022609.png)
+(docs\screenshot\Screenshot 2026-11-30 021910.png)
+(docs\screenshot\Screenshot 2026-11-30 014757.png)
+(docs\screenshot\Screenshot 2026-11-30 014753.png)
+(docs\screenshot\Screenshot 2026-11-30 014749.png)
+(docs\screenshot\Screenshot 2026-11-30 014745.png)
+(docs\screenshot\Screenshot 2026-11-30 014739.png)
+(docs\screenshot\Screenshot 2026-11-30 014735.png)
