@@ -84,11 +84,11 @@ perpustakaan/
 5. Data master (buku, kopi buku, anggota) dikelola lewat menu masing-masing.
 
 ## 6. Screenshot 
- ![image](docs/screenshot/Screenshot 2026-11-30 022609.png)
- ![image](docs/screenshot/Screenshot 2026-11-30 021910.png)
- ![image](docs/screenshot/Screenshot 2026-11-30 014757.png)
- ![image](docs/screenshot/Screenshot 2026-11-30 014753.png)
- ![image](docs/screenshot/Screenshot 2026-11-30 014749.png)
- ![image](docs/screenshot/Screenshot 2026-11-30 014745.png)
- ![image](docs/screenshot/Screenshot 2026-11-30 014739.png)
- ![image](docs/screenshot/Screenshot 2026-11-30 014735.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20022609.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20021910.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20014757.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20014753.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20014749.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20014745.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20014739.png)
+![image](docs/screenshot/Screenshot%202026-11-30%20014735.png)
