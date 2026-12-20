@@ -69,6 +69,10 @@ require __DIR__ . '/layout/header.php';
         <strong>Data Anggota</strong>
         <span>Mahasiswa dan dosen yang terdaftar</span>
     </a>
+    <a href="<?= BASE_URL ?>/petugas/index.php">
+        <strong>Data Petugas</strong>
+        <span>NIK, jabatan, dan kontak petugas perpustakaan</span>
+    </a>
 </div>
 
 <h2>Peminjaman melewati jatuh tempo</h2>

@@ -23,6 +23,7 @@ if (!isset($menu))  $menu  = '';
             <a href="<?= BASE_URL ?>/buku/index.php" class="<?= $menu == 'buku' ? 'aktif' : '' ?>">Buku</a>
             <a href="<?= BASE_URL ?>/kopi/index.php" class="<?= $menu == 'kopi' ? 'aktif' : '' ?>">Kopi Buku</a>
             <a href="<?= BASE_URL ?>/anggota/index.php" class="<?= $menu == 'anggota' ? 'aktif' : '' ?>">Anggota</a>
+            <a href="<?= BASE_URL ?>/petugas/index.php" class="<?= $menu == 'petugas' ? 'aktif' : '' ?>">Petugas</a>
         </nav>
     </div>
 </header>

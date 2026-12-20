@@ -21,6 +21,7 @@ Detail_Peminjaman, Pengembalian, Detail_Pengembalian, Denda, dan Petugas.
 | Buku | Tambah buku | Daftar + cari judul/pengarang/kategori | Ubah data buku | Hapus buku |
 | Kopi Buku | Tambah kopi (bisa banyak sekaligus) | Daftar + filter status | Ubah rak / status | Hapus kopi |
 | Anggota | Tambah mahasiswa atau dosen | Daftar + cari nama/NIM/NIDN | Ubah data anggota | Hapus anggota |
+| Petugas | Tambah petugas (NIK 16 digit, jabatan, telepon) | Daftar + cari nama/NIK/jabatan | Ubah data petugas | Hapus petugas (ditolak jika tercatat pada transaksi) |
 
 Aturan yang diterapkan (dari Constraint Specification Fase 1):
 
@@ -37,7 +38,7 @@ Validasi dan pengaman data:
 - Semua query memakai prepared statement (mysqli).
 - Semua tombol hapus memakai konfirmasi `confirm()` dan dikirim lewat POST.
 - Data yang masih dipakai tidak bisa dihapus (buku yang punya kopi, anggota yang punya
-  riwayat peminjaman, peminjaman yang masih punya denda belum lunas).
+  riwayat peminjaman, petugas yang tercatat pada transaksi, peminjaman yang masih punya denda belum lunas).
 - Proses yang melibatkan beberapa tabel (peminjaman, pengembalian, tambah anggota, hapus)
   memakai transaksi, jadi gagal semua atau berhasil semua.
 
@@ -67,6 +68,7 @@ perpustakaan/
   assets/style.css
   buku/             index, create, edit, delete (+ form, validasi)
   anggota/          index, create, edit, delete (+ form, validasi)
+  petugas/          index, create, edit, delete (+ form, validasi)
   kopi/             index, create, edit, delete
   peminjaman/       index, create, edit, kembali, delete
   denda/            index, bayar
@@ -81,14 +83,14 @@ perpustakaan/
 3. Saat buku kembali: klik **Kembalikan** pada baris peminjaman -> isi tanggal dan kondisi
    tiap buku -> Simpan. Denda muncul otomatis bila ada.
 4. Menu **Denda** -> klik **Tandai Lunas** setelah denda dibayar.
-5. Data master (buku, kopi buku, anggota) dikelola lewat menu masing-masing.
+5. Data master (buku, kopi buku, anggota, petugas) dikelola lewat menu masing-masing.
 
-## 6. Screenshot 
-![image](docs/screenshot/Screenshot%202026-11-30%20014735.png)
-![image](docs/screenshot/Screenshot%202026-11-30%20014739.png)
-![image](docs/screenshot/Screenshot%202026-11-30%20014745.png)
-![image](docs/screenshot/Screenshot%202026-11-30%20014749.png)
-![image](docs/screenshot/Screenshot%202026-11-30%20014753.png)
-![image](docs/screenshot/Screenshot%202026-11-30%20014757.png)
-![image](docs/screenshot/Screenshot%202026-11-30%20021910.png)
-![image](docs/screenshot/Screenshot%202026-11-30%20022609.png)
+## 6. Screenshot
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 014735.png)
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 022609.png)
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 021910.png)
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 014757.png)
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 014753.png)
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 014749.png)
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 014745.png)
+(C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 014739.png)
